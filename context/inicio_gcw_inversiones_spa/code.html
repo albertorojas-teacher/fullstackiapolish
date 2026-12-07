@@ -1,0 +1,802 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="es"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"surface-tint":"#b0c6ff","tertiary":"#bac8dc","secondary-fixed":"#c4e7ff","primary-fixed":"#d9e2ff","outline-variant":"#434653","outline":"#8d909e","primary-fixed-dim":"#b0c6ff","on-error":"#690005","on-secondary-container":"#00374d","inverse-primary":"#1d59c1","error-container":"#93000a","on-secondary-fixed":"#001e2c","background":"#0f131b","on-secondary":"#00354a","on-surface-variant":"#c3c6d5","secondary-container":"#00a6e0","surface-variant":"#31353d","sapphire-vibrant":"#1D64E2","on-tertiary-container":"#c1cfe4","on-tertiary-fixed":"#0e1c2c","surface-bright":"#353941","tertiary-fixed-dim":"#bac8dc","on-surface":"#dfe2ed","sapphire-deep":"#082F6D","secondary":"#7bd0ff","inverse-on-surface":"#2d3038","on-background":"#dfe2ed","error":"#ffb4ab","surface-container-low":"#181c23","surface-container-highest":"#31353d","surface-dim":"#0f131b","surface-glass":"rgba(15, 23, 42, 0.65)","primary-container":"#0f52ba","on-primary-fixed":"#001945","surface-container":"#1c2027","surface":"#0f131b","inverse-surface":"#dfe2ed","obsidian-base":"#05070B","on-error-container":"#ffdad6","on-secondary-fixed-variant":"#004c69","on-primary-fixed-variant":"#00419c","primary":"#b0c6ff","on-tertiary-fixed-variant":"#3a4859","on-tertiary":"#243141","cyan-refraction":"#38BDF8","surface-container-lowest":"#0a0e15","tertiary-container":"#4b596a","chrome-bright":"#E2E8F0","on-primary":"#002c6f","chrome-border":"rgba(226, 232, 240, 0.16)","secondary-fixed-dim":"#7bd0ff","surface-container-high":"#262a32","tertiary-fixed":"#d6e4f9","on-primary-container":"#bcceff"},borderRadius:{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},spacing:{"gutter":"1.5rem","margin":"4rem","space-md":"1rem","space-xl":"2.5rem","margin-mobile":"1.25rem","space-xs":"0.25rem","space-sm":"0.5rem","gutter-mobile":"1rem","space-lg":"1.5rem"},fontFamily:{"body-md":["Plus Jakarta Sans"],"label-lg":["Space Grotesk"],"body-sm":["Plus Jakarta Sans"],"display":["Space Grotesk"],"label-sm":["Space Grotesk"],"headline-sm":["Space Grotesk"],"headline-lg":["Space Grotesk"],"body-lg":["Plus Jakarta Sans"],"headline-md":["Space Grotesk"],"display-mobile":["Space Grotesk"],"label-md":["Space Grotesk"],"headline-lg-mobile":["Space Grotesk"]},fontSize:{"body-md":["15px",{lineHeight:"24px",letterSpacing:"0em",fontWeight:"400"}],"label-lg":["14px",{lineHeight:"20px",letterSpacing:"0.08em",fontWeight:"600"}],"body-sm":["13px",{lineHeight:"20px",letterSpacing:"0em",fontWeight:"400"}],"display":["56px",{lineHeight:"64px",letterSpacing:"-0.03em",fontWeight:"700"}],"label-sm":["10px",{lineHeight:"14px",letterSpacing:"0.16em",fontWeight:"600"}],"headline-sm":["20px",{lineHeight:"28px",letterSpacing:"0em",fontWeight:"600"}],"headline-lg":["40px",{lineHeight:"48px",letterSpacing:"-0.02em",fontWeight:"600"}],"body-lg":["18px",{lineHeight:"28px",letterSpacing:"-0.01em",fontWeight:"400"}],"headline-md":["28px",{lineHeight:"36px",letterSpacing:"-0.01em",fontWeight:"600"}],"display-mobile":["36px",{lineHeight:"44px",letterSpacing:"-0.02em",fontWeight:"700"}],"label-md":["12px",{lineHeight:"16px",letterSpacing:"0.12em",fontWeight:"500"}],"headline-lg-mobile":["28px",{lineHeight:"36px",letterSpacing:"-0.01em",fontWeight:"600"}]}}}};</script></head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased selection:bg-sapphire-vibrant selection:text-white"><header class="fixed top-0 left-0 right-0 z-50 bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-20 max-w-[1360px] mx-auto px-margin-mobile md:px-margin flex items-center justify-between gap-gutter"><div class="flex items-center gap-space-md"><div class="flex flex-col"><span class="font-headline-sm text-headline-sm tracking-tight text-chrome-bright font-bold">GCW INVERSIONES</span><span class="font-label-sm text-label-sm uppercase tracking-widest text-cyan-refraction">Restauración &amp; Pulido Premium</span></div></div><nav class="hidden lg:flex items-center gap-space-lg" data-active-classes="text-white font-semibold"><a aria-current="page" class="uppercase tracking-wider transition-colors text-white font-semibold" data-path="inicio" href="#">Inicio</a><a class="font-label-lg text-label-lg uppercase tracking-wider text-on-surface-variant hover:text-on-surface transition-colors" data-path="servicios" href="#">Servicios</a><a class="font-label-lg text-label-lg uppercase tracking-wider text-on-surface-variant hover:text-on-surface transition-colors" data-path="antes-y-despues" href="#">Antes y Después</a><a class="font-label-lg text-label-lg uppercase tracking-wider text-on-surface-variant hover:text-on-surface transition-colors" data-path="nosotros" href="#">Nosotros</a><a class="font-label-lg text-label-lg uppercase tracking-wider text-on-surface-variant hover:text-on-surface transition-colors" data-path="preguntas-frecuentes" href="#">Preguntas Frecuentes</a></nav><div class="flex items-center gap-space-md"><a class="hidden sm:inline-flex items-center px-space-md py-space-sm rounded-DEFAULT bg-gradient-to-r from-sapphire-vibrant to-primary-container text-white font-label-md text-label-md uppercase tracking-wider shadow-[0_0_24px_rgba(56,189,248,0.22)] hover:shadow-[0_0_32px_rgba(56,189,248,0.4)] transition-all" data-path="cotizar" href="#">Solicitar Cotización</a><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida/AEtjO1VPxbG-GxCzFRqQ3vlgok0RtTGmq6TMTrSEQIsIcvkwl3OEOEIzOc-d0PnzmEotP-pR3l6sdMjqZv1tR_zAPIr59av7xvMPiailzFTGhG0C83tXBCcaiu9UAjtYWclBeD3ofu8AdIsYpnnXHB4gj_XMksM-gqjslgLb3HN8kBciDlIE-m_iBKht-p-7M9I--hzglr4iOW_WC1OqdVSL4yufyJi_ZYy8_qVcZVD2AdCkRZ8sU1E7gFrBeA"/></div></div></header><main class="w-full pt-20 bg-surface min-h-screen"><div class="flex flex-col w-full">
+<!-- HERO SECTION -->
+<section class="relative w-full overflow-hidden bg-obsidian-base py-space-xl lg:py-24">
+<!-- Atmospheric Ambient Glows -->
+<div class="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[350px] bg-sapphire-deep/30 blur-[130px] pointer-events-none rounded-full"></div>
+<div class="absolute -top-10 right-10 w-[350px] h-[350px] bg-cyan-refraction/10 blur-[90px] pointer-events-none rounded-full"></div>
+<div class="max-w-[1360px] mx-auto px-margin-mobile md:px-margin relative z-10">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-center">
+<!-- Text Content -->
+<div class="lg:col-span-7 flex flex-col gap-space-md">
+<!-- Quality Badge -->
+<div class="inline-flex items-center gap-space-xs px-space-md py-space-xs rounded-full bg-surface-glass backdrop-blur-md self-start shadow-sm">
+<span class="w-2 h-2 rounded-full bg-cyan-refraction animate-pulse"></span>
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-cyan-refraction">Evaluación técnica previa de viabilidad • Tecnología de pulido óptico</span>
+</div>
+<h1 class="font-display text-display font-bold tracking-tight text-chrome-bright leading-[1.08]">
+            Restauración y Pulido Especializado de <span class="bg-gradient-to-r from-cyan-refraction via-primary-fixed to-sapphire-vibrant bg-clip-text text-transparent">Cristales de Alta Gama</span>
+</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl leading-relaxed">
+            Recuperamos la transparencia y brillo original de sus superficies de vidrio dañadas por rayas o marcas leves sin la necesidad de costosos reemplazos tras un diagnóstico de precisión.
+          </p>
+<!-- CTAs -->
+<div class="flex flex-wrap items-center gap-space-md pt-space-sm">
+<a class="inline-flex items-center justify-center gap-space-xs px-space-xl py-4 rounded-DEFAULT bg-gradient-to-r from-sapphire-vibrant via-primary-container to-sapphire-deep text-white font-label-lg text-label-lg uppercase tracking-wider shadow-[0_0_28px_rgba(29,100,226,0.38)] hover:shadow-[0_0_38px_rgba(56,189,248,0.55)] transition-all" href="#cotizacion">
+<span class="material-symbols-outlined text-[20px]">chat</span>
+              Solicitar Cotización Inmediata
+            </a>
+<a class="inline-flex items-center justify-center gap-space-xs px-space-xl py-4 rounded-DEFAULT bg-surface-glass backdrop-blur-md text-chrome-bright font-label-lg text-label-lg uppercase tracking-wider hover:bg-surface-container transition-all" href="#servicios">
+<span class="material-symbols-outlined text-[20px]">layers</span>
+              Ver Catálogo de Servicios
+            </a>
+</div>
+<!-- Quick Metrics Bar -->
+<div class="grid grid-cols-3 gap-space-md pt-space-lg mt-space-sm bg-surface-container-lowest/60 backdrop-blur-md rounded-xl p-space-md">
+<div class="flex flex-col">
+<span class="font-headline-md text-headline-md font-bold text-cyan-refraction">Hasta -70%</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-outline">Costo vs Reemplazo</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-md text-headline-md font-bold text-chrome-bright">99.8%</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-outline">Claridad Óptica</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-md text-headline-md font-bold text-secondary">0%</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-outline">Distorsión Focal</span>
+</div>
+</div>
+</div>
+<!-- Hero Visual: Prismatic Emblem & Glass Surface Showcase -->
+<div class="lg:col-span-5 relative flex items-center justify-center">
+<div class="relative w-full max-w-[480px] aspect-square rounded-2xl bg-gradient-to-br from-surface-container-high/70 via-surface-container/50 to-obsidian-base p-space-md backdrop-blur-xl shadow-2xl flex flex-col justify-between overflow-hidden">
+<!-- Specular Light Effect -->
+<div class="absolute -top-32 -left-32 w-64 h-64 bg-cyan-refraction/20 blur-[80px] rounded-full pointer-events-none"></div>
+<!-- Top Header in Visual Card -->
+<div class="flex items-center justify-between z-10">
+<div class="flex items-center gap-space-xs">
+<span class="w-2.5 h-2.5 rounded-full bg-sapphire-vibrant"></span>
+<span class="font-label-sm text-label-sm text-on-surface uppercase tracking-widest">GCW Precision Glazing SpA</span>
+</div>
+<span class="font-label-sm text-label-sm text-cyan-refraction font-mono">DIAG-CALIBRATED</span>
+</div>
+<!-- Central Jewel-Cut Motif (Matching GCW Emblem) -->
+<div class="relative flex items-center justify-center my-auto py- space-md z-10">
+<div class="relative w-44 h-44 rounded-full bg-surface-container-lowest/80 backdrop-blur-2xl flex items-center justify-center shadow-[0_0_40px_rgba(29,100,226,0.35)]">
+<!-- Outer Cyan Orbit -->
+<div class="absolute inset-0 rounded-full bg-gradient-to-tr from-sapphire-vibrant via-transparent to-cyan-refraction opacity-40"></div>
+<!-- Diamond Core Icon -->
+<span class="material-symbols-outlined text-[72px] text-cyan-refraction" style="font-variation-settings: 'FILL' 1;">diamond</span>
+</div>
+<!-- Floating Micro Glass Card 1 -->
+<div class="absolute -bottom-4 -left-4 bg-surface-container-highest/80 backdrop-blur-md p-space-sm rounded-lg shadow-xl flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-cyan-refraction text-[20px]">verified</span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-chrome-bright font-bold">Cristal Templado &amp; Laminado</span>
+<span class="font-label-sm text-[9px] text-outline uppercase tracking-wider">Aprobado por Norma</span>
+</div>
+</div>
+</div>
+<!-- Bottom Diagnostic Info -->
+<div class="z-10 bg-surface-container-lowest/90 backdrop-blur-md rounded-lg p-space-sm flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-label-sm text-[11px] text-outline uppercase">Rugosidad Superficial (Ra)</span>
+<span class="font-headline-sm text-headline-sm font-bold text-chrome-bright">&lt; 0.04 μm</span>
+</div>
+<div class="flex items-center gap-space-xs px-space-sm py-1 rounded bg-sapphire-vibrant/20 text-cyan-refraction font-label-sm text-label-sm uppercase tracking-wider font-semibold">
+                Grado Óptico
+              </div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- QUIÉNES SOMOS & PROPUESTA DE VALOR -->
+<section class="w-full bg-surface-container-lowest py-space-xl lg:py-28 relative" id="nosotros">
+<div class="max-w-[1360px] mx-auto px-margin-mobile md:px-margin">
+<!-- Section Header -->
+<div class="flex flex-col gap-space-xs max-w-3xl mb-space-xl">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-cyan-refraction">Quiénes Somos • Ingeniería en Superficies</span>
+<h2 class="font-headline-lg text-headline-lg font-bold text-chrome-bright">
+          Soluciones de Restauración que Evitan Costosos Reemplazos
+        </h2>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed pt-space-xs">
+          GCW Inversiones ofrece soluciones especializadas de restauración y pulido de vidrio para recuperar la apariencia de superficies dañadas por rayas o marcas leves, ayudando a reducir drásticamente la necesidad de reemplazar cristales cuando la evaluación técnica rigurosa determina que es viable.
+        </p>
+</div>
+<!-- Bento Grid de Propuesta de Valor -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter">
+<!-- Card 1: Ahorro -->
+<div class="flex flex-col justify-between p-space-lg rounded-xl bg-surface-container/70 backdrop-blur-md hover:bg-surface-container-high transition-all shadow-md">
+<div class="flex flex-col gap-space-sm">
+<div class="w-12 h-12 rounded-lg bg-sapphire-vibrant/20 flex items-center justify-center text-cyan-refraction">
+<span class="material-symbols-outlined text-[28px]">savings</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm font-bold text-chrome-bright">Ahorro de hasta un 70%</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              El reemplazo de termopaneles o vidrios de gran formato implica costos de grúa, desmonte y fabricación. Nuestro pulido in situ reduce el gasto en una fracción significativa.
+            </p>
+</div>
+<div class="mt-space-md pt-space-sm flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-outline">Eficiencia Directa</span>
+<span class="font-label-sm text-label-sm text-cyan-refraction font-bold">Alta Rentabilidad</span>
+</div>
+</div>
+<!-- Card 2: Mínima Disrupción -->
+<div class="flex flex-col justify-between p-space-lg rounded-xl bg-surface-container/70 backdrop-blur-md hover:bg-surface-container-high transition-all shadow-md">
+<div class="flex flex-col gap-space-sm">
+<div class="w-12 h-12 rounded-lg bg-sapphire-vibrant/20 flex items-center justify-center text-cyan-refraction">
+<span class="material-symbols-outlined text-[28px]">speed</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm font-bold text-chrome-bright">Mínima Disrupción</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              Trabajamos sin necesidad de desinstalar los cristales de su marco arquitectónico. Cero escombros, sin sellados rotos y con áreas operativas en tiempo récord.
+            </p>
+</div>
+<div class="mt-space-md pt-space-sm flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-outline">Trabajo In Situ</span>
+<span class="font-label-sm text-label-sm text-secondary font-bold">100% Limpio</span>
+</div>
+</div>
+<!-- Card 3: Claridad Óptica -->
+<div class="flex flex-col justify-between p-space-lg rounded-xl bg-surface-container/70 backdrop-blur-md hover:bg-surface-container-high transition-all shadow-md">
+<div class="flex flex-col gap-space-sm">
+<div class="w-12 h-12 rounded-lg bg-sapphire-vibrant/20 flex items-center justify-center text-cyan-refraction">
+<span class="material-symbols-outlined text-[28px]">blur_off</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm font-bold text-chrome-bright">Claridad Óptica Diáfana</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              Empleamos compuestos abrasivos micronizados de óxido de cerio purificado para garantizar una refracción de luz impecable y ausencia total de distorsión visual o efecto lupa.
+            </p>
+</div>
+<div class="mt-space-md pt-space-sm flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-outline">Acabado Técnico</span>
+<span class="font-label-sm text-label-sm text-cyan-refraction font-bold">Sin Distorsión</span>
+</div>
+</div>
+<!-- Card 4: Precisión Milimétrica -->
+<div class="flex flex-col justify-between p-space-lg rounded-xl bg-surface-container/70 backdrop-blur-md hover:bg-surface-container-high transition-all shadow-md">
+<div class="flex flex-col gap-space-sm">
+<div class="w-12 h-12 rounded-lg bg-sapphire-vibrant/20 flex items-center justify-center text-cyan-refraction">
+<span class="material-symbols-outlined text-[28px]">precision_manufacturing</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm font-bold text-chrome-bright">Precisión Milimétrica</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              Evaluamos la profundidad del arañazo previa intervención. Si el daño supera los límites estructurales seguros del cristal, asesoramos con absoluta honestidad técnica.
+            </p>
+</div>
+<div class="mt-space-md pt-space-sm flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-outline">Seguridad</span>
+<span class="font-label-sm text-label-sm text-secondary font-bold">Diagnóstico Ético</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SERVICIOS ESPECIALIZADOS -->
+<section class="w-full bg-surface py-space-xl lg:py-28 relative" id="servicios">
+<div class="max-w-[1360px] mx-auto px-margin-mobile md:px-margin">
+<!-- Section Header -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md mb-space-xl">
+<div class="flex flex-col gap-space-xs max-w-2xl">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-cyan-refraction">Catálogo Integral</span>
+<h2 class="font-headline-lg text-headline-lg font-bold text-chrome-bright">
+            Servicios Principales de Restauración &amp; Pulido
+          </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Intervención meticulosa diseñada para cada tipología de vidrio, desde obras residenciales e institucionales hasta aplicaciones vehiculares especializadas.
+          </p>
+</div>
+<a class="inline-flex items-center gap-space-xs px-space-md py-space-sm rounded-DEFAULT bg-surface-container-high text-cyan-refraction hover:bg-surface-container-highest transition-colors font-label-md text-label-md uppercase tracking-wider self-start md:self-auto" href="#cotizacion">
+          Consultar Viabilidad de Proyecto
+          <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+<!-- Services Grid (7 Specific Services from Document) -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
+<!-- Servicio 1: Cristales Arquitectónicos -->
+<div class="group relative flex flex-col justify-between p-space-lg rounded-xl bg-surface-container/60 backdrop-blur-md hover:bg-surface-container-high transition-all shadow-md overflow-hidden">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="w-10 h-10 rounded-lg bg-sapphire-vibrant/20 flex items-center justify-center text-cyan-refraction">
+<span class="material-symbols-outlined text-[24px]">apartment</span>
+</span>
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Gran Formato</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm font-bold text-chrome-bright group-hover:text-cyan-refraction transition-colors">
+              Cristales Arquitectónicos
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              Restauración y pulido de ventanales de fachada, termopaneles residenciales y paños de vidrio de gran escala afectados por microabrasión, depósitos minerales o roce de obra.
+            </p>
+<div class="pt-space-xs flex flex-wrap gap-1">
+<span class="px-2 py-0.5 rounded bg-surface-container-lowest text-on-surface text-[11px] font-mono">Termopaneles</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-lowest text-on-surface text-[11px] font-mono">Fachadas Continuas</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-lowest text-on-surface text-[11px] font-mono">Laminados</span>
+</div>
+</div>
+<div class="mt-space-md pt-space-sm flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-cyan-refraction">Zona puntual o paño total</span>
+<span class="material-symbols-outlined text-[18px] text-outline group-hover:translate-x-1 transition-transform">east</span>
+</div>
+</div>
+<!-- Servicio 2: Barandas y Barandales -->
+<div class="group relative flex flex-col justify-between p-space-lg rounded-xl bg-surface-container/60 backdrop-blur-md hover:bg-surface-container-high transition-all shadow-md overflow-hidden">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="w-10 h-10 rounded-lg bg-sapphire-vibrant/20 flex items-center justify-center text-cyan-refraction">
+<span class="material-symbols-outlined text-[24px]">deck</span>
+</span>
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Seguridad &amp; Estética</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm font-bold text-chrome-bright group-hover:text-cyan-refraction transition-colors">
+              Barandas &amp; Barandales
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              Restauración integral de superficies, eliminación de rayas producidas por roce de mobiliario, mascotas y desvanecimiento de piquetes leves en terrazas, balcones y escaleras.
+            </p>
+<div class="pt-space-xs flex flex-wrap gap-1">
+<span class="px-2 py-0.5 rounded bg-surface-container-lowest text-on-surface text-[11px] font-mono">Terrazas Exteriores</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-lowest text-on-surface text-[11px] font-mono">Escaleras Flotantes</span>
+</div>
+</div>
+<div class="mt-space-md pt-space-sm flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-cyan-refraction">Vidrio templado grueso</span>
+<span class="material-symbols-outlined text-[18px] text-outline group-hover:translate-x-1 transition-transform">east</span>
+</div>
+</div>
+<!-- Servicio 3: Pulido de Espejos -->
+<div class="group relative flex flex-col justify-between p-space-lg rounded-xl bg-surface-container/60 backdrop-blur-md hover:bg-surface-container-high transition-all shadow-md overflow-hidden">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="w-10 h-10 rounded-lg bg-sapphire-vibrant/20 flex items-center justify-center text-cyan-refraction">
+<span class="material-symbols-outlined text-[24px]">flip</span>
+</span>
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Tratamiento Fino</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm font-bold text-chrome-bright group-hover:text-cyan-refraction transition-colors">
+              Pulido de Espejos
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              Evaluación y tratamiento sumamente cuidadoso de marcas superficiales y bordes biselados sin dañar el azogue posterior ni generar reflejos fantasma.
+            </p>
+<div class="pt-space-xs flex flex-wrap gap-1">
+<span class="px-2 py-0.5 rounded bg-surface-container-lowest text-on-surface text-[11px] font-mono">Espejos Monumentales</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-lowest text-on-surface text-[11px] font-mono">Vestidores Lujo</span>
+</div>
+</div>
+<div class="mt-space-md pt-space-sm flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-cyan-refraction">Preservación de azogue</span>
+<span class="material-symbols-outlined text-[18px] text-outline group-hover:translate-x-1 transition-transform">east</span>
+</div>
+</div>
+<!-- Servicio 4: Restauración de Encimeras -->
+<div class="group relative flex flex-col justify-between p-space-lg rounded-xl bg-surface-container/60 backdrop-blur-md hover:bg-surface-container-high transition-all shadow-md overflow-hidden">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="w-10 h-10 rounded-lg bg-sapphire-vibrant/20 flex items-center justify-center text-cyan-refraction">
+<span class="material-symbols-outlined text-[24px]">countertops</span>
+</span>
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Vitrocerámica</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm font-bold text-chrome-bright group-hover:text-cyan-refraction transition-colors">
+              Restauración de Encimeras
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              Tratamiento de superficies de vitrocerámica y vidrio técnico termo-resistente según evaluación previa. Eliminación de rayaduras por ollas y marcas de limpieza abrasiva.
+            </p>
+<div class="pt-space-xs flex flex-wrap gap-1">
+<span class="px-2 py-0.5 rounded bg-surface-container-lowest text-on-surface text-[11px] font-mono">Placas de Inducción</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-lowest text-on-surface text-[11px] font-mono">Vidrio Técnico</span>
+</div>
+</div>
+<div class="mt-space-md pt-space-sm flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-cyan-refraction">Resistencia térmica</span>
+<span class="material-symbols-outlined text-[18px] text-outline group-hover:translate-x-1 transition-transform">east</span>
+</div>
+</div>
+<!-- Servicio 5: Puertas de Ducha & Shower Doors -->
+<div class="group relative flex flex-col justify-between p-space-lg rounded-xl bg-surface-container/60 backdrop-blur-md hover:bg-surface-container-high transition-all shadow-md overflow-hidden">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="w-10 h-10 rounded-lg bg-sapphire-vibrant/20 flex items-center justify-center text-cyan-refraction">
+<span class="material-symbols-outlined text-[24px]">shower</span>
+</span>
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Desgaste &amp; Sarro</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm font-bold text-chrome-bright group-hover:text-cyan-refraction transition-colors">
+              Puertas de Ducha &amp; Shower Doors
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              Remoción de rayas, pulido mecánico y recuperación de cristales afectados por sarro incrustado profundo que no cede con químicos tradicionales.
+            </p>
+<div class="pt-space-xs flex flex-wrap gap-1">
+<span class="px-2 py-0.5 rounded bg-surface-container-lowest text-on-surface text-[11px] font-mono">Sarro Silicatado</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-lowest text-on-surface text-[11px] font-mono">Mamparas de Ducha</span>
+</div>
+</div>
+<div class="mt-space-md pt-space-sm flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-cyan-refraction">Sellado hidrofóbico</span>
+<span class="material-symbols-outlined text-[18px] text-outline group-hover:translate-x-1 transition-transform">east</span>
+</div>
+</div>
+<!-- Servicio 6: Trabajos Especiales en Vidrio -->
+<div class="group relative flex flex-col justify-between p-space-lg rounded-xl bg-surface-container/60 backdrop-blur-md hover:bg-surface-container-high transition-all shadow-md overflow-hidden">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="w-10 h-10 rounded-lg bg-sapphire-vibrant/20 flex items-center justify-center text-cyan-refraction">
+<span class="material-symbols-outlined text-[24px]">handyman</span>
+</span>
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">A Medida</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm font-bold text-chrome-bright group-hover:text-cyan-refraction transition-colors">
+              Trabajos Especiales en Vidrio
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              Atención de cristales con rayas unitarias aisladas, bordes, cantos pulidos o biseles. Tratamiento minucioso de piezas de diseño según análisis previo de factibilidad.
+            </p>
+<div class="pt-space-xs flex flex-wrap gap-1">
+<span class="px-2 py-0.5 rounded bg-surface-container-lowest text-on-surface text-[11px] font-mono">Bordes y Cantos</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-lowest text-on-surface text-[11px] font-mono">Mobiliario de Autor</span>
+</div>
+</div>
+<div class="mt-space-md pt-space-sm flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-cyan-refraction">Soluciones personalizadas</span>
+<span class="material-symbols-outlined text-[18px] text-outline group-hover:translate-x-1 transition-transform">east</span>
+</div>
+</div>
+<!-- Servicio 7: Vidrios Automotrices (Ocupa ancho completo en desktop o tarjeta destacada) -->
+<div class="group relative lg:col-span-3 flex flex-col md:flex-row items-center justify-between p-space-lg rounded-xl bg-gradient-to-r from-surface-container via-surface-container-high to-surface-container/80 backdrop-blur-md shadow-md overflow-hidden">
+<div class="flex flex-col md:flex-row items-start md:items-center gap-space-md max-w-3xl">
+<div class="w-14 h-14 rounded-xl bg-sapphire-vibrant/20 flex items-center justify-center text-cyan-refraction shrink-0">
+<span class="material-symbols-outlined text-[32px]">directions_car</span>
+</div>
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-space-xs">
+<span class="font-headline-sm text-headline-sm font-bold text-chrome-bright">Vidrios Automotrices</span>
+<span class="px-2 py-0.5 rounded bg-cyan-refraction/20 text-cyan-refraction font-label-sm text-[10px] uppercase font-bold">Evaluación Estricta</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Evaluación técnica y pulido de cristales laterales, aletas y parabrisas de vehículos de alta gama exclusivamente cuando la profundidad del daño lo permite y no compromete el laminado de seguridad vial.
+              </p>
+</div>
+</div>
+<a class="mt-space-md md:mt-0 shrink-0 inline-flex items-center gap-space-xs px-space-lg py-space-sm rounded-DEFAULT bg-sapphire-vibrant hover:bg-primary-container text-white font-label-md text-label-md uppercase tracking-wider transition-all" href="#cotizacion">
+            Consultar Automotriz
+            <span class="material-symbols-outlined text-[16px]">chevron_right</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- CÓMO TRABAJAMOS (METODOLOGÍA EN 4 PASOS) -->
+<section class="w-full bg-surface-container-lowest py-space-xl lg:py-28 relative">
+<div class="max-w-[1360px] mx-auto px-margin-mobile md:px-margin">
+<!-- Section Header -->
+<div class="text-center max-w-2xl mx-auto mb-space-xl flex flex-col gap-space-xs">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-cyan-refraction">Flujo de Trabajo Claro</span>
+<h2 class="font-headline-lg text-headline-lg font-bold text-chrome-bright">¿Cómo Trabajamos en GCW?</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          Un proceso transparente, ágil y fundado en diagnósticos verídicos para garantizar que cada intervención tenga viabilidad técnica 100% certera.
+        </p>
+</div>
+<!-- 4 Steps Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter relative">
+<!-- Step 1 -->
+<div class="flex flex-col p-space-lg rounded-xl bg-surface-container/60 backdrop-blur-md relative">
+<div class="flex items-center justify-between mb-space-md">
+<span class="font-display text-[32px] font-bold text-sapphire-vibrant">01</span>
+<span class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center text-cyan-refraction">
+<span class="material-symbols-outlined text-[20px]">add_a_photo</span>
+</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm font-bold text-chrome-bright mb-space-xs">Recepción de Solicitud</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+            Envío de fotografías nítidas, videos cortos o detalles de la superficie mediante WhatsApp o nuestro formulario digital de cotización rápida.
+          </p>
+<div class="mt-space-md text-[11px] font-mono text-outline uppercase tracking-wider">Canal: WhatsApp / Web</div>
+</div>
+<!-- Step 2 -->
+<div class="flex flex-col p-space-lg rounded-xl bg-surface-container/60 backdrop-blur-md relative">
+<div class="flex items-center justify-between mb-space-md">
+<span class="font-display text-[32px] font-bold text-cyan-refraction">02</span>
+<span class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center text-cyan-refraction">
+<span class="material-symbols-outlined text-[20px]">fact_check</span>
+</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm font-bold text-chrome-bright mb-space-xs">Evaluación Técnica</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+            Análisis microscópico y óptico del tipo y profundidad del daño para confirmar fehacientemente si el pulido es viable sin alterar la integridad estructural.
+          </p>
+<div class="mt-space-md text-[11px] font-mono text-outline uppercase tracking-wider">Criterio: Profundidad Segura</div>
+</div>
+<!-- Step 3 -->
+<div class="flex flex-col p-space-lg rounded-xl bg-surface-container/60 backdrop-blur-md relative">
+<div class="flex items-center justify-between mb-space-md">
+<span class="font-display text-[32px] font-bold text-primary">03</span>
+<span class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center text-cyan-refraction">
+<span class="material-symbols-outlined text-[20px]">request_quote</span>
+</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm font-bold text-chrome-bright mb-space-xs">Cotización Exacta</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+            Presupuesto ajustado según el tipo de cristal, la densidad de rayas y si corresponde trabajar un sector puntual o la totalidad del paño.
+          </p>
+<div class="mt-space-md text-[11px] font-mono text-outline uppercase tracking-wider">Presupuesto: Sin Letra Chica</div>
+</div>
+<!-- Step 4 -->
+<div class="flex flex-col p-space-lg rounded-xl bg-surface-container/60 backdrop-blur-md relative">
+<div class="flex items-center justify-between mb-space-md">
+<span class="font-display text-[32px] font-bold text-secondary">04</span>
+<span class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center text-cyan-refraction">
+<span class="material-symbols-outlined text-[20px]">verified_user</span>
+</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm font-bold text-chrome-bright mb-space-xs">Ejecución &amp; Acabado</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+            Coordinación de visita técnica o demostración in situ. Ejecución precisa con pulidoras de velocidad regulada hasta devolver la pureza cristalina original.
+          </p>
+<div class="mt-space-md text-[11px] font-mono text-outline uppercase tracking-wider">Entrega: Certificación Óptica</div>
+</div>
+</div>
+<!-- Trust Assurance Box -->
+<div class="mt-space-lg p-space-md rounded-lg bg-surface-container flex flex-col sm:flex-row items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-cyan-refraction text-[28px]">format_image_left</span>
+<span class="font-body-sm text-body-sm text-on-surface">¿Dudas sobre la profundidad de su daño? Realizamos pruebas de viabilidad fotográfica en menos de 15 minutos sin costo.</span>
+</div>
+<a class="font-label-sm text-label-sm text-cyan-refraction uppercase tracking-wider font-semibold whitespace-nowrap hover:underline" href="#cotizacion">
+          Consultar Ahora →
+        </a>
+</div>
+</div>
+</section>
+<!-- GALERÍA ANTES Y DESPUÉS (INTERACTIVA) -->
+<section class="w-full bg-surface py-space-xl lg:py-28 relative" id="antes-despues">
+<div class="max-w-[1360px] mx-auto px-margin-mobile md:px-margin">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md mb-space-xl">
+<div class="flex flex-col gap-space-xs max-w-2xl">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-cyan-refraction">Casos Clínicos de Restauración</span>
+<h2 class="font-headline-lg text-headline-lg font-bold text-chrome-bright">
+            Resultados Tangibles: Antes y Después
+          </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Deslice el separador central para observar la transición real entre un cristal severamente rayado por abrasión y su restauración óptica total realizada por nuestros especialistas.
+          </p>
+</div>
+<!-- Filter Pills -->
+<div class="flex flex-wrap gap-space-xs" id="gallery-filters">
+<button class="px-space-md py-1.5 rounded-full bg-sapphire-vibrant text-white font-label-sm text-label-sm uppercase tracking-wider font-semibold">Todos</button>
+<button class="px-space-md py-1.5 rounded-full bg-surface-container text-on-surface-variant hover:text-white font-label-sm text-label-sm uppercase tracking-wider">Ventanales</button>
+<button class="px-space-md py-1.5 rounded-full bg-surface-container text-on-surface-variant hover:text-white font-label-sm text-label-sm uppercase tracking-wider">Shower Doors</button>
+<button class="px-space-md py-1.5 rounded-full bg-surface-container text-on-surface-variant hover:text-white font-label-sm text-label-sm uppercase tracking-wider">Barandas</button>
+</div>
+</div>
+<!-- Interactive Before / After Split Slider Container -->
+<div class="relative w-full max-w-5xl mx-auto aspect-[16/9] md:aspect-[21/9] rounded-2xl overflow-hidden shadow-2xl bg-obsidian-base select-none" id="comparison-slider">
+<!-- AFTER Image (Underneath) -->
+<div class="absolute inset-0 w-full h-full bg-cover bg-center" data-alt="High-end architectural floor-to-ceiling glass window perfectly polished and crystal clear overlooking a luxury city skyline at dusk with sharp reflections and zero scratches. Ultra-high clarity luxury modern penthouse setting with sapphire and cyan light highlights." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBBVPct93taZ0FjbgxZCxqOSdN3_wK4LHxTahlx78xOEFlqx38pcLiQR0DxuN48wxd77Ww4SLGbCA_Ezz03tgFnakWl7om8cTMOvjA17Xl7Wojnvu8w4XVaCQ6dgqS2bC9vkwweBjFFQbvCoxZY6_NuAMQl0xRVyg_KmhX4FQx_bp2P0YEkoo1dPc5AlniDPyLWtsIX04X-rwK48laCf5WIO7TETxjdLH99c6MYaxk')">
+<!-- After Tag -->
+<div class="absolute top-4 right-4 bg-sapphire-vibrant/90 backdrop-blur-md text-white font-label-sm text-label-sm uppercase tracking-wider px-space-md py-1 rounded-DEFAULT shadow-md z-10">
+            Después: Pulido Óptico GCW
+          </div>
+</div>
+<!-- BEFORE Image (Top Layer, clipped by slider) -->
+<div class="absolute inset-y-0 left-0 overflow-hidden bg-cover bg-center transition-[width]" data-alt="Close up view of heavily scratched tempered architectural glass window pane showing deep white abrasive scratch marks and mineral hard water staining impairing visibility in a luxury building. Photorealistic lighting highlighting surface imperfections and scratches." id="before-layer" style="width: 50%; background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAJT1H_ayZ_LHC2U-1jxWb3xUN6kO2om9vi_-GDFLM_Yp5d60jYvabbbCp06YLr8UZxj3cp9T_uOkDeFsK8phEZiN-gm15Fa8fotL_BLDTx53Rkd3jf-lN-Rqz78Un8ozSJQ4UJfPXR-elFSdWDkM9MvW31TyEVrgYnFYNbfe3ZZJPJRW-u8kkY4MhDPBvi1VUkqiHCRR-xx-9mKkQ78EtWnQ7jxk596C3GTKQsL4Q')">
+<!-- Before Tag -->
+<div class="absolute top-4 left-4 bg-surface-container-lowest/90 backdrop-blur-md text-error font-label-sm text-label-sm uppercase tracking-wider px-space-md py-1 rounded-DEFAULT shadow-md z-10">
+            Antes: Abrasión y Rayas
+          </div>
+</div>
+<!-- Vertical Drag Handle Line -->
+<div class="absolute inset-y-0 pointer-events-none" id="slider-handle" style="left: 50%;">
+<div class="w-0.5 h-full bg-cyan-refraction shadow-[0_0_15px_#38BDF8] relative -translate-x-1/2">
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-obsidian-base border-2 border-cyan-refraction flex items-center justify-center text-cyan-refraction shadow-xl cursor-ew-resize pointer-events-auto">
+<span class="material-symbols-outlined text-[20px]">swap_horiz</span>
+</div>
+</div>
+</div>
+<!-- Slider Range Input for Accessibility & Direct Control -->
+<input aria-label="Comparar antes y después" class="absolute inset-0 w-full h-full opacity-0 cursor-ew-resize z-30" id="slider-range" max="100" min="0" type="range" value="50"/>
+</div>
+<!-- Additional Evidence Thumbnails -->
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter mt-space-lg">
+<div class="p-space-md rounded-xl bg-surface-container/60 backdrop-blur-md flex flex-col gap-space-xs">
+<div class="w-full h-36 rounded-lg bg-cover bg-center" data-alt="Tempered glass balcony railing after specialized scratch removal treatment reflecting clear blue sky and mountains without distortion, pristine and smooth." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB_h08IZ90zZhvk-9MmxFjW8UA-59cktNb4Jvk4Sv9iSSp_ig_pIWYjJfTBHR4GF6izWQdhUAnnQtFVWzpkWsFptC-hw1Q3vgmKG2yAJXu1cSNvh7DHUZldr3xQLBqmso9a3z6GB0SZVLp2rTK22moR56gjCzMRU01TOFpOLOo0nUiA4vSPG3gnHQmsYAOI6xMIC1xhJOQ-uvhj0mM1VLUSzuR4YHCBwnnmlktKxhA')"></div>
+<span class="font-label-sm text-label-sm text-cyan-refraction uppercase tracking-wider mt-1">Baranda Terraza Las Condes</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Eliminación de 14 rayas por limpieza con fibra abrasiva.</span>
+</div>
+<div class="p-space-md rounded-xl bg-surface-container/60 backdrop-blur-md flex flex-col gap-space-xs">
+<div class="w-full h-36 rounded-lg bg-cover bg-center" data-alt="Glass shower door completely restored from thick limescale and abrasive water spot stains, totally transparent and sparkling." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCXu18gyjribToVxwEu_zmjll2Y2ouQGJRIFNWlayNsiHiQYf8_a9e3oo39rZRlsjH9rWrKd9nQfi-RdFpfb-aHgkn5l7hwWNW3Wm7pUotTsgx23GI-fVS-W3XRq5XoqLH7KtQq-u627mnCurdxNa-7fI69jLSGls2pADMKsBM4kuHyI6fLtb2fmaF6O6XBOzGjZ8RFdS2ETkOfedoERV4fpXjLlGq0l46YSz7wbH4')"></div>
+<span class="font-label-sm text-label-sm text-cyan-refraction uppercase tracking-wider mt-1">Shower Door Vitacura</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Recuperación de sarro mineral petrificado en paño completo.</span>
+</div>
+<div class="p-space-md rounded-xl bg-surface-container/60 backdrop-blur-md flex flex-col gap-space-xs">
+<div class="w-full h-36 rounded-lg bg-cover bg-center" data-alt="Induction cooktop vitroceramic glass surface completely restored from pots and pans scuff marks, deep black glossy finish." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAJpC3sWhQhrlIF68stt1pD71ZnpXMN56RdTjRSgZuJrs5r-cM7eAYl1n05rfkhQFRWeSMWoImmICHWTH2-7drx_U6MTNGvMjzgwnV4u1GowEnRtXmNtGKJDfG6L8UdFkI2hc2PqYfT-B8fLislHn4XClHPj2JjsDEl29exzjgg-o_t5E1gGsa0RQUpW_M9Y9UqXguRy-ntuW-yHNXY1L33DxNHyvRTveA7gnp2KIU')"></div>
+<span class="font-label-sm text-label-sm text-cyan-refraction uppercase tracking-wider mt-1">Encimera Vitrocerámica Lo Barnechea</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Desvanecido de marcas circulares de ollas y fricción.</span>
+</div>
+</div>
+</div>
+</section>
+<!-- FORMULARIO DE COTIZACIÓN Y CONTACTO DIRECTO -->
+<section class="w-full bg-surface-container-lowest py-space-xl lg:py-28 relative" id="cotizacion">
+<div class="max-w-[1360px] mx-auto px-margin-mobile md:px-margin">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-start">
+<!-- Column 1: Contact Details & Service Notice -->
+<div class="lg:col-span-5 flex flex-col gap-space-md">
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-cyan-refraction">Contacto Inmediato</span>
+<h2 class="font-headline-lg text-headline-lg font-bold text-chrome-bright">
+              Cotice su Proyecto en Minutos
+            </h2>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+              Adjunte detalles de sus superficies dañadas. Nuestro equipo técnico responderá con la prefactibilidad y una estimación presupuestaria clara.
+            </p>
+</div>
+<!-- Direct Channels Cards -->
+<div class="flex flex-col gap-space-sm pt-space-xs">
+<!-- WhatsApp -->
+<a class="flex items-center gap-space-md p-space-md rounded-xl bg-surface-container hover:bg-surface-container-high transition-all group shadow-sm" href="https://wa.me/56984521930" rel="noopener noreferrer" target="_blank">
+<div class="w-12 h-12 rounded-lg bg-emerald-500/20 text-emerald-400 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[28px]">chat</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-outline">WhatsApp Directo</span>
+<span class="font-headline-sm text-headline-sm font-bold text-chrome-bright group-hover:text-cyan-refraction transition-colors">+56 9 8452 1930</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Atención continua y evaluación rápida por fotos</span>
+</div>
+</a>
+<!-- Correo -->
+<div class="flex items-center gap-space-md p-space-md rounded-xl bg-surface-container shadow-sm">
+<div class="w-12 h-12 rounded-lg bg-sapphire-vibrant/20 text-cyan-refraction flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[28px]">mail</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-outline">Correo Corporativo</span>
+<span class="font-headline-sm text-headline-sm font-bold text-chrome-bright">contacto@gcwinversiones.cl</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Para proyectos inmobiliarios y licitaciones</span>
+</div>
+</div>
+<!-- Cobertura -->
+<div class="flex items-center gap-space-md p-space-md rounded-xl bg-surface-container shadow-sm">
+<div class="w-12 h-12 rounded-lg bg-sapphire-vibrant/20 text-cyan-refraction flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[28px]">location_on</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-outline">Zonas de Atención</span>
+<span class="font-headline-sm text-headline-sm font-bold text-chrome-bright">Región Metropolitana</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Cobertura interregional previa evaluación</span>
+</div>
+</div>
+</div>
+<!-- Technical Disclaimer Note -->
+<div class="p-space-md rounded-xl bg-surface-container/40 border-l-2 border-cyan-refraction flex flex-col gap-1">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-cyan-refraction font-bold">Nota de Viabilidad Técnica</span>
+<p class="font-body-sm text-body-sm text-outline leading-relaxed">
+              La viabilidad del pulido depende del tipo y profundidad del daño. Quemaduras profundas o trizaduras estructurales pueden requerir el reemplazo del cristal. Siempre entregamos un diagnóstico sincero antes de cualquier intervención.
+            </p>
+</div>
+</div>
+<!-- Column 2: Quotation Form -->
+<div class="lg:col-span-7">
+<form class="flex flex-col gap-space-md p-space-lg md:p-space-xl rounded-2xl bg-surface-container/70 backdrop-blur-xl shadow-2xl" id="quote-form">
+<div class="flex items-center justify-between pb-space-xs">
+<h3 class="font-headline-md text-headline-md font-bold text-chrome-bright">Formulario de Evaluación</h3>
+<span class="font-label-sm text-label-sm text-cyan-refraction uppercase tracking-wider font-mono">Paso 1 de 2</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<!-- Nombre -->
+<div class="flex flex-col gap-1">
+<label class="font-label-sm text-label-sm uppercase tracking-wider text-outline" for="name">Nombre Completo *</label>
+<input class="w-full bg-surface-container-lowest px-space-md py-3 rounded-DEFAULT text-chrome-bright font-body-sm text-body-sm focus:outline-none focus:ring-1 focus:ring-cyan-refraction" id="name" placeholder="Ej. Carlos Valenzuela" required="" type="text"/>
+</div>
+<!-- Teléfono / WhatsApp -->
+<div class="flex flex-col gap-1">
+<label class="font-label-sm text-label-sm uppercase tracking-wider text-outline" for="phone">Teléfono / WhatsApp *</label>
+<input class="w-full bg-surface-container-lowest px-space-md py-3 rounded-DEFAULT text-chrome-bright font-body-sm text-body-sm focus:outline-none focus:ring-1 focus:ring-cyan-refraction" id="phone" placeholder="+56 9 1234 5678" required="" type="tel"/>
+</div>
+</div>
+<!-- Selector Tipo de Cristal -->
+<div class="flex flex-col gap-1">
+<label class="font-label-sm text-label-sm uppercase tracking-wider text-outline" for="glass-type">Tipo de Cristal o Superficie *</label>
+<select class="w-full bg-surface-container-lowest px-space-md py-3 rounded-DEFAULT text-chrome-bright font-body-sm text-body-sm focus:outline-none focus:ring-1 focus:ring-cyan-refraction" id="glass-type" required="">
+<option disabled="" selected="" value="">Seleccione la categoría de cristal...</option>
+<option value="arquitectonico">Cristales arquitectónicos (Ventanales / Termopaneles)</option>
+<option value="barandas">Barandas y barandales (Terrazas / Escaleras)</option>
+<option value="espejos">Pulido de espejos de gran formato</option>
+<option value="encimeras">Restauración de encimeras vitrocerámicas</option>
+<option value="shower">Puertas de ducha y shower doors</option>
+<option value="especiales">Trabajos especiales / Rayas unitarias o cantos</option>
+<option value="automotriz">Vidrios automotrices (Evaluación previa)</option>
+</select>
+</div>
+<!-- Alcance -->
+<div class="flex flex-col gap-1">
+<label class="font-label-sm text-label-sm uppercase tracking-wider text-outline">Alcance Estimado del Trabajo</label>
+<div class="grid grid-cols-2 gap-space-sm pt-1">
+<label class="flex items-center gap-space-xs p-space-sm rounded-DEFAULT bg-surface-container-lowest cursor-pointer hover:bg-surface-container-high transition-colors">
+<input checked="" class="accent-sapphire-vibrant" name="scope" type="radio" value="puntual"/>
+<span class="font-body-sm text-body-sm text-on-surface">Zona puntual / Raya aislada</span>
+</label>
+<label class="flex items-center gap-space-xs p-space-sm rounded-DEFAULT bg-surface-container-lowest cursor-pointer hover:bg-surface-container-high transition-colors">
+<input class="accent-sapphire-vibrant" name="scope" type="radio" value="completo"/>
+<span class="font-body-sm text-body-sm text-on-surface">Paño completo / Microabrasión general</span>
+</label>
+</div>
+</div>
+<!-- Descripción del Daño -->
+<div class="flex flex-col gap-1">
+<label class="font-label-sm text-label-sm uppercase tracking-wider text-outline" for="damage-desc">Breve Descripción del Daño</label>
+<textarea class="w-full bg-surface-container-lowest px-space-md py-3 rounded-DEFAULT text-chrome-bright font-body-sm text-body-sm focus:outline-none focus:ring-1 focus:ring-cyan-refraction resize-none" id="damage-desc" placeholder="Indique cantidad aproximada de rayas, si se sienten al pasar la uña, o si se trata de sarro mineral..." rows="3"></textarea>
+</div>
+<!-- Botón Adjuntar Foto Simulado -->
+<div class="flex flex-col gap-1">
+<label class="font-label-sm text-label-sm uppercase tracking-wider text-outline">Fotografía del Daño (Recomendado para evaluación)</label>
+<div class="border-dashed border-2 border-outline/30 rounded-DEFAULT p-space-md flex flex-col items-center justify-center gap-1 hover:border-cyan-refraction transition-colors bg-surface-container-lowest cursor-pointer">
+<span class="material-symbols-outlined text-cyan-refraction text-[28px]">cloud_upload</span>
+<span class="font-body-sm text-body-sm text-chrome-bright font-medium">Haga clic o arrastre fotos del daño aquí</span>
+<span class="font-label-sm text-[11px] text-outline">JPG, PNG hasta 10MB (o adjunte directamente por WhatsApp)</span>
+<input class="hidden" id="photo-upload" type="file"/>
+</div>
+</div>
+<!-- Submit Buttons -->
+<div class="flex flex-col sm:flex-row items-center gap-space-md pt-space-xs">
+<button class="w-full sm:w-auto flex-1 inline-flex items-center justify-center gap-space-xs px-space-xl py-4 rounded-DEFAULT bg-gradient-to-r from-emerald-600 to-emerald-500 hover:from-emerald-500 hover:to-emerald-400 text-white font-label-lg text-label-lg uppercase tracking-wider shadow-lg transition-all" id="whatsapp-btn" type="button">
+<span class="material-symbols-outlined text-[20px]">chat</span>
+                Enviar y Cotizar por WhatsApp
+              </button>
+<button class="w-full sm:w-auto inline-flex items-center justify-center gap-space-xs px-space-lg py-4 rounded-DEFAULT bg-surface-container-highest hover:bg-surface-bright text-chrome-bright font-label-lg text-label-lg uppercase tracking-wider transition-all" type="submit">
+                Enviar por Email
+              </button>
+</div>
+<span class="font-label-sm text-[11px] text-center text-outline">Privacidad resguardada. No compartimos sus datos con terceros.</span>
+</form>
+</div>
+</div>
+</div>
+</section>
+<!-- PREGUNTAS FRECUENTES (FAQ & INFORMACIÓN ÚTIL) -->
+<section class="w-full bg-surface py-space-xl lg:py-28 relative" id="faq">
+<div class="max-w-[1360px] mx-auto px-margin-mobile md:px-margin">
+<!-- Section Header -->
+<div class="text-center max-w-2xl mx-auto mb-space-xl flex flex-col gap-space-xs">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-cyan-refraction">Información Técnica Útil</span>
+<h2 class="font-headline-lg text-headline-lg font-bold text-chrome-bright">Preguntas Frecuentes</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          Respuestas transparentes sobre las capacidades del pulido óptico, tiempos de servicio y criterios de recuperación de cristales.
+        </p>
+</div>
+<!-- FAQ Accordion -->
+<div class="max-w-4xl mx-auto flex flex-col gap-space-sm" id="faq-accordion">
+<!-- FAQ Item 1 -->
+<div class="rounded-xl bg-surface-container/60 backdrop-blur-md overflow-hidden shadow-sm">
+<button class="w-full p-space-lg flex items-center justify-between text-left gap-space-md font-headline-sm text-headline-sm font-semibold text-chrome-bright hover:text-cyan-refraction transition-colors" onclick="toggleFaq(this)">
+<span>¿Se pueden quitar todas las rayas de un cristal?</span>
+<span class="material-symbols-outlined text-[24px] text-cyan-refraction shrink-0 transition-transform duration-300">expand_more</span>
+</button>
+<div class="px-space-lg pb-space-lg text-on-surface-variant font-body-md text-body-md leading-relaxed hidden">
+<p>
+              No todas. El pulido óptico remueve con total éxito rayas leves a moderadas, marcas de espátulas, roce abrasivo de limpieza y sarro mineral incrustado. Sin embargo, quemaduras de soldadura profunda (piquetes de escoria incandescente) o rayas de profundidad severa (que retienen fuertemente la uña) pueden comprometer el grosor estructural del cristal y, en esos casos específicos, se aconseja el reemplazo directo. Siempre realizamos un diagnóstico ético preliminar.
+            </p>
+</div>
+</div>
+<!-- FAQ Item 2 -->
+<div class="rounded-xl bg-surface-container/60 backdrop-blur-md overflow-hidden shadow-sm">
+<button class="w-full p-space-lg flex items-center justify-between text-left gap-space-md font-headline-sm text-headline-sm font-semibold text-chrome-bright hover:text-cyan-refraction transition-colors" onclick="toggleFaq(this)">
+<span>¿Cómo sé si mi cristal es recuperable?</span>
+<span class="material-symbols-outlined text-[24px] text-cyan-refraction shrink-0 transition-transform duration-300">expand_more</span>
+</button>
+<div class="px-space-lg pb-space-lg text-on-surface-variant font-body-md text-body-md leading-relaxed hidden">
+<p>
+              La prueba casera más rápida es la "prueba de la uña": deslice la uña transversalmente sobre la raya. Si la uña resbala o siente un salto muy sutil, el cristal tiene un 95% de probabilidad de ser recuperado al 100%. Si la uña se traba en una fisura profunda, es necesario que nos envíe una fotografía en macro o un video corto para que nuestros técnicos dictaminen la viabilidad.
+            </p>
+</div>
+</div>
+<!-- FAQ Item 3 -->
+<div class="rounded-xl bg-surface-container/60 backdrop-blur-md overflow-hidden shadow-sm">
+<button class="w-full p-space-lg flex items-center justify-between text-left gap-space-md font-headline-sm text-headline-sm font-semibold text-chrome-bright hover:text-cyan-refraction transition-colors" onclick="toggleFaq(this)">
+<span>¿El pulido genera distorsión visual o "efecto lupa"?</span>
+<span class="material-symbols-outlined text-[24px] text-cyan-refraction shrink-0 transition-transform duration-300">expand_more</span>
+</button>
+<div class="px-space-lg pb-space-lg text-on-surface-variant font-body-md text-body-md leading-relaxed hidden">
+<p>
+              No, cuando es ejecutado por GCW. A diferencia de procesos manuales improvisados, utilizamos un método de desbaste cónico progresivo con pads de diamante micronizado y compuestos refinados de óxido de cerio que disipan el desnivel en un radio amplio y gradual. Esto preserva la planimetría perfecta y la pureza óptica sin distorsión focal.
+            </p>
+</div>
+</div>
+<!-- FAQ Item 4 -->
+<div class="rounded-xl bg-surface-container/60 backdrop-blur-md overflow-hidden shadow-sm">
+<button class="w-full p-space-lg flex items-center justify-between text-left gap-space-md font-headline-sm text-headline-sm font-semibold text-chrome-bright hover:text-cyan-refraction transition-colors" onclick="toggleFaq(this)">
+<span>¿Cuánto tiempo toma la ejecución del servicio?</span>
+<span class="material-symbols-outlined text-[24px] text-cyan-refraction shrink-0 transition-transform duration-300">expand_more</span>
+</button>
+<div class="px-space-lg pb-space-lg text-on-surface-variant font-body-md text-body-md leading-relaxed hidden">
+<p>
+              Una zona puntual o una raya aislada suele tomar entre 45 minutos y 1.5 horas. La restauración de paños completos (como un ventanal termopanel de 2x2 metros o una puerta de shower door completa) suele tomar entre 2 y 4 horas. Al realizarse in situ y en seco/semiselem, el cristal queda listo para uso inmediato sin tiempos de fraguado.
+            </p>
+</div>
+</div>
+<!-- FAQ Item 5 -->
+<div class="rounded-xl bg-surface-container/60 backdrop-blur-md overflow-hidden shadow-sm">
+<button class="w-full p-space-lg flex items-center justify-between text-left gap-space-md font-headline-sm text-headline-sm font-semibold text-chrome-bright hover:text-cyan-refraction transition-colors" onclick="toggleFaq(this)">
+<span>¿Atienden obras en construcción o recepción final municipal?</span>
+<span class="material-symbols-outlined text-[24px] text-cyan-refraction shrink-0 transition-transform duration-300">expand_more</span>
+</button>
+<div class="px-space-lg pb-space-lg text-on-surface-variant font-body-md text-body-md leading-relaxed hidden">
+<p>
+              Sí, colaboramos activamente con empresas constructoras e inmobiliarias antes de la entrega final de departamentos y edificios para reparar cristales rayados durante faenas de limpieza o albañilería, evitando multas por atraso y reemplazos innecesarios.
+            </p>
+</div>
+</div>
+</div>
+<!-- Final Banner CTA -->
+<div class="mt-space-xl p-space-xl rounded-2xl bg-gradient-to-r from-surface-container-high via-surface-container to-sapphire-deep/30 flex flex-col md:flex-row items-center justify-between gap-space-lg shadow-xl">
+<div class="flex flex-col gap-1 max-w-xl">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-cyan-refraction font-bold">Diagnóstico Profesional Sin Costo</span>
+<h3 class="font-headline-md text-headline-md font-bold text-chrome-bright">¿Listo para recuperar el brillo y valor de sus cristales?</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Conéctese hoy mismo con un especialista técnico de GCW Inversiones SpA.</p>
+</div>
+<a class="inline-flex items-center gap-space-xs px-space-xl py-4 rounded-DEFAULT bg-sapphire-vibrant hover:bg-primary-container text-white font-label-lg text-label-lg uppercase tracking-wider shadow-lg transition-all shrink-0" href="#cotizacion">
+<span class="material-symbols-outlined text-[20px]">chat</span>
+          Iniciar Cotización
+        </a>
+</div>
+</div>
+</section>
+</div>
+<script>
+  // Interactive Before & After Slider Logic
+  const sliderRange = document.getElementById('slider-range');
+  const beforeLayer = document.getElementById('before-layer');
+  const sliderHandle = document.getElementById('slider-handle');
+
+  if (sliderRange && beforeLayer && sliderHandle) {
+    sliderRange.addEventListener('input', (e) => {
+      const val = e.target.value;
+      beforeLayer.style.width = val + '%';
+      sliderHandle.style.left = val + '%';
+    });
+  }
+
+  // FAQ Accordion Toggle
+  function toggleFaq(button) {
+    const content = button.nextElementSibling;
+    const icon = button.querySelector('.material-symbols-outlined');
+    const isHidden = content.classList.contains('hidden');
+
+    // Close others
+    document.querySelectorAll('#faq-accordion > div').forEach(item => {
+      const c = item.querySelector('div:last-child');
+      const ic = item.querySelector('.material-symbols-outlined');
+      if (c && !c.classList.contains('hidden')) {
+        c.classList.add('hidden');
+        if (ic) ic.style.transform = 'rotate(0deg)';
+      }
+    });
+
+    if (isHidden) {
+      content.classList.remove('hidden');
+      if (icon) icon.style.transform = 'rotate(180deg)';
+    }
+  }
+
+  // Quick WhatsApp Integration in Form
+  const whatsappBtn = document.getElementById('whatsapp-btn');
+  if (whatsappBtn) {
+    whatsappBtn.addEventListener('click', () => {
+      const name = document.getElementById('name').value || 'Cliente';
+      const phone = document.getElementById('phone').value || 'No indicado';
+      const glass = document.getElementById('glass-type').value || 'Cristal general';
+      const desc = document.getElementById('damage-desc').value || 'Consulta por evaluación técnica';
+      
+      const text = encodeURIComponent(
+        `Hola GCW Inversiones, solicito cotización:\n\n*Nombre:* ${name}\n*Teléfono:* ${phone}\n*Tipo de Cristal:* ${glass}\n*Detalle del daño:* ${desc}`
+      );
+      window.open(`https://wa.me/56984521930?text=${text}`, '_blank');
+    });
+  }
+</script></main><footer class="w-full bg-surface-container-lowest text-on-surface"><div class="max-w-[1360px] mx-auto px-margin-mobile md:px-margin py-space-xl"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter mb-space-xl"><div class="flex flex-col gap-space-sm"><span class="font-headline-sm text-headline-sm font-bold text-chrome-bright">GCW INVERSIONES</span><p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">Ingeniería especializada en restauración óptica, desmanchado de sarro profundo, grafitis al ácido y eliminación de micro-abrasión en cristales templados y laminados de alta exigencia.</p><div class="inline-flex items-center gap-space-xs mt-space-sm"><span class="w-2 h-2 rounded-full bg-cyan-refraction animate-pulse"></span><span class="font-label-sm text-label-sm text-cyan-refraction tracking-widest uppercase">Certificación Técnica de Claridad</span></div></div><div class="flex flex-col gap-space-sm"><span class="font-label-lg text-label-lg font-semibold uppercase tracking-wider text-chrome-bright">Navegación Rápida</span><ul class="flex flex-col gap-space-xs"><li class="list-none"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="inicio" href="#">Inicio</a></li><li class="list-none"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="servicios" href="#">Servicios de Pulido</a></li><li class="list-none"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="antes-y-despues" href="#">Galería Antes y Después</a></li><li class="list-none"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="nosotros" href="#">Sobre GCW SpA</a></li><li class="list-none"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="preguntas-frecuentes" href="#">Preguntas Frecuentes</a></li></ul></div><div class="flex flex-col gap-space-sm"><span class="font-label-lg text-label-lg font-semibold uppercase tracking-wider text-chrome-bright">Áreas de Cobertura</span><p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">Operaciones de campo para proyectos comerciales, inmobiliarios y residenciales de lujo en toda la Región Metropolitana y cobertura interregional bajo evaluación de proyecto.</p><div class="mt-space-xs p-space-sm bg-surface-container rounded-DEFAULT"><span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary block">Disponibilidad Inmediata</span><span class="font-body-sm text-body-sm text-on-surface-variant">Servicios Programados &amp; Asistencia de Urgencia</span></div></div><div class="flex flex-col gap-space-sm"><span class="font-label-lg text-label-lg font-semibold uppercase tracking-wider text-chrome-bright">Contacto Directo</span><div class="flex flex-col gap-space-xs"><span class="font-body-sm text-body-sm text-on-surface-variant">contacto@gcwinversiones.cl</span><span class="font-body-sm text-body-sm text-on-surface-variant">+56 9 8452 1930</span><span class="font-body-sm text-body-sm text-on-surface-variant">Santiago, Chile</span></div><a class="inline-flex items-center justify-center gap-space-xs mt-space-sm px-space-md py-space-sm rounded-DEFAULT bg-surface-container-high text-cyan-refraction font-label-md text-label-md uppercase tracking-wider hover:bg-surface-container-highest transition-colors" data-path="cotizar" href="#">WhatsApp Cotizaciones</a></div></div><div class="pt-space-lg flex flex-col sm:flex-row items-center justify-between gap-space-md bg-surface-container-lowest"><span class="font-label-sm text-label-sm text-outline tracking-wider">© 2025 GCW Inversiones SpA. Todos los derechos reservados.</span><div class="flex items-center gap-space-lg"><a class="font-label-sm text-label-sm text-outline hover:text-on-surface transition-colors tracking-wider" data-path="aviso-legal" href="#">Aviso Legal</a><a class="font-label-sm text-label-sm text-outline hover:text-on-surface transition-colors tracking-wider" data-path="terminos" href="#">Términos de Servicio</a></div></div></div></footer></body></html>
