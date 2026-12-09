@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { BeforeAfterSlider } from "@/components/before-after-slider";
 import { ButtonLink } from "@/components/buttons";
 import { Container } from "@/components/container";
 import { GlassCard } from "@/components/glass-card";
@@ -99,7 +100,7 @@ export default function Home() {
     <main id="inicio" className="overflow-hidden pt-20">
       <section className="relative flex min-h-[calc(100vh-5rem)] items-center py-16 lg:py-24">
         <div
-          className="pointer-events-none absolute left-1/2 top-1/3 h-72 w-[44rem] -translate-x-1/2 rounded-full bg-sapphire-deep/20 blur-[130px]"
+          className="pointer-events-none absolute left-1/2 top-1/3 h-72 w-176 -translate-x-1/2 rounded-full bg-sapphire-deep/20 blur-[130px]"
           aria-hidden="true"
         />
 
@@ -233,15 +234,7 @@ export default function Home() {
           <div className="mt-10 grid gap-4 lg:grid-cols-3">
             {["Cristales arquitectónicos", "Barandas de vidrio", "Vidrios especiales"].map((label) => (
               <GlassCard key={label} className="p-2">
-                <div className="relative aspect-[3/2] overflow-hidden rounded-sm">
-                  <Image
-                    src="/images/gallery-placeholder.svg"
-                    alt={`Imagen placeholder de ${label}`}
-                    fill
-                    className="object-cover"
-                    sizes="(max-width: 1024px) 100vw, 33vw"
-                  />
-                </div>
+                <BeforeAfterSlider label={label} />
                 <p className="px-4 py-4 font-display text-sm font-semibold text-chrome-bright">
                   {label}
                 </p>

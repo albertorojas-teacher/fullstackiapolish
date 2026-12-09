@@ -57,6 +57,10 @@ html {
   scroll-behavior: smooth;
 }
 
+section[id], main[id] {
+  scroll-margin-top: 5rem;
+}
+
 body {
   min-height: 100%;
   background:

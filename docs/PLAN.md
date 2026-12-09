@@ -149,6 +149,31 @@ Criterio de salida:
 - No existen problemas críticos de navegación o lectura.
 - Los elementos interactivos son utilizables por teclado.
 
+### Fase 8 — Despliegue a producción
+
+1. Crear o confirmar el proyecto de Vercel asociado al repositorio.
+2. Configurar el directorio raíz como `frontend/` si el despliegue no se realiza desde ese directorio.
+3. Configurar el build de Next.js y las variables públicas necesarias, si existieran.
+4. Conectar la rama `main` al entorno de producción de Vercel.
+5. Crear un despliegue de preview y verificar:
+   - renderizado completo de la página;
+   - navegación interna;
+   - enlaces telefónicos;
+   - imágenes placeholder;
+   - responsive en móvil y escritorio;
+   - metadatos y título;
+   - ausencia de errores de runtime y consola.
+6. Realizar el despliegue final a producción solo después de validar el preview.
+7. Configurar el dominio de producción, redirecciones HTTP a HTTPS y el dominio `www` si corresponde.
+8. Verificar la URL pública final con una revisión visual en navegador real.
+
+Criterio de salida:
+
+- La página está publicada en una URL de producción HTTPS.
+- El despliegue de `main` corresponde al estado aprobado y revisado.
+- No existen errores visibles, enlaces rotos ni fallos de navegación.
+- El sitio es accesible desde móvil y escritorio.
+
 ## Verificaciones obligatorias
 
 Para la sección frontend:
