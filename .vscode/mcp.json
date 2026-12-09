@@ -1,0 +1,12 @@
+{
+  "servers": {
+    "Vercel": {
+      "type": "http",
+      "url": "https://mcp.vercel.com"
+    },
+    "Render": {
+      "type": "http",
+      "url": "https://mcp.render.com/mcp"
+    }
+  }
+}
