@@ -1,0 +1,44 @@
+import { ButtonLink } from "@/components/buttons";
+import { Container } from "@/components/container";
+
+const navItems = [
+  { href: "#inicio", label: "Inicio" },
+  { href: "#servicios", label: "Servicios" },
+  { href: "#nosotros", label: "Nosotros" },
+  { href: "#preguntas", label: "Preguntas" },
+];
+
+export function SiteHeader() {
+  return (
+    <header className="fixed inset-x-0 top-0 z-50 border-b border-white/5 bg-surface/80 backdrop-blur-xl">
+      <Container>
+        <div className="flex h-20 items-center justify-between gap-4">
+          <a
+            href="#inicio"
+            className="font-display text-sm font-bold tracking-[0.08em] text-chrome-bright sm:text-base"
+            aria-label="JCW Inversiones, ir al inicio"
+          >
+            JCW <span className="text-cyan-refraction">INVERSIONES</span>
+          </a>
+
+          <nav className="hidden items-center gap-7 lg:flex" aria-label="Navegación principal">
+            {navItems.map((item) => (
+              <a
+                key={item.href}
+                href={item.href}
+                className="font-display text-xs font-semibold uppercase tracking-[0.12em] text-on-surface-variant transition-colors hover:text-chrome-bright"
+              >
+                {item.label}
+              </a>
+            ))}
+          </nav>
+
+          <ButtonLink href="tel:+56934877254" className="hidden sm:inline-flex">
+            <span aria-hidden="true">TEL</span>
+            <span className="hidden md:inline">+56 9 3487 7254</span>
+          </ButtonLink>
+        </div>
+      </Container>
+    </header>
+  );
+}

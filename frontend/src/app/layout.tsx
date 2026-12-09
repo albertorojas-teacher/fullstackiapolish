@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import { Plus_Jakarta_Sans, Space_Grotesk } from "next/font/google";
+import { SiteFooter } from "@/components/site-footer";
+import { SiteHeader } from "@/components/site-header";
 import "./globals.css";
 
 const plusJakartaSans = Plus_Jakarta_Sans({
@@ -15,9 +17,16 @@ const spaceGrotesk = Space_Grotesk({
 });
 
 export const metadata: Metadata = {
-  title: "JCW Inversiones | Restauración y pulido de cristales",
+  title: "JCW Inversiones | Restauración y pulido de cristales en Chile",
   description:
-    "Servicios profesionales de restauración y pulido de cristales en Chile.",
+    "Restauración y pulido especializado de cristales. Evaluación técnica previa y cobertura en todo Chile.",
+  openGraph: {
+    title: "JCW Inversiones",
+    description:
+      "Restauración y pulido especializado de cristales en Chile.",
+    locale: "es_CL",
+    type: "website",
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
@@ -26,7 +35,11 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="es"
       className={`${plusJakartaSans.variable} ${spaceGrotesk.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col">{children}</body>
+      <body className="min-h-full flex flex-col">
+        <SiteHeader />
+        {children}
+        <SiteFooter />
+      </body>
     </html>
   );
 }
