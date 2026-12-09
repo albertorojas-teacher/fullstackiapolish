@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+:root {
+  --surface: #0f131b;
+  --surface-lowest: #0a0e15;
+  --surface-container: #1c2027;
+  --on-surface: #dfe2ed;
+  --on-surface-variant: #c3c6d5;
+  --primary: #b0c6ff;
+  --primary-container: #0f52ba;
+  --secondary: #7bd0ff;
+  --cyan-refraction: #38bdf8;
+  --chrome-bright: #e2e8f0;
+  --outline: #8d909e;
+}
+
+@theme inline {
+  --color-surface: var(--surface);
+  --color-surface-lowest: var(--surface-lowest);
+  --color-surface-container: var(--surface-container);
+  --color-on-surface: var(--on-surface);
+  --color-on-surface-variant: var(--on-surface-variant);
+  --color-primary: var(--primary);
+  --color-primary-container: var(--primary-container);
+  --color-secondary: var(--secondary);
+  --color-cyan-refraction: var(--cyan-refraction);
+  --color-chrome-bright: var(--chrome-bright);
+  --color-outline: var(--outline);
+  --font-sans: var(--font-plus-jakarta-sans);
+  --font-display: var(--font-space-grotesk);
+}
+
+html {
+  background: var(--surface);
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--surface);
+  color: var(--on-surface);
+  font-family: var(--font-plus-jakarta-sans), sans-serif;
+}
+
+::selection {
+  background: var(--primary-container);
+  color: #ffffff;
+}
