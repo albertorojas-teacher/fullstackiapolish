@@ -1,9 +1,9 @@
-import Image from "next/image";
 import { BeforeAfterSlider } from "@/components/before-after-slider";
 import { ButtonLink } from "@/components/buttons";
 import { Container } from "@/components/container";
 import { GlassCard } from "@/components/glass-card";
 import { PhoneContact } from "@/components/phone-contact";
+import { ProjectImage } from "@/components/project-image";
 import { StatusBadge } from "@/components/status-badge";
 
 const services = [
@@ -128,12 +128,9 @@ export default function Home() {
 
             <div className="mt-10 col-span-4 md:col-span-8 lg:col-span-5 lg:mt-0">
               <GlassCard className="relative min-h-80 overflow-hidden p-0">
-                <Image
-                  src="/images/gallery-placeholder.svg"
-                  alt="Placeholder visual para futuras fotografías de trabajos"
-                  fill
+                <ProjectImage
+                  label="trabajo destacado de restauración"
                   priority
-                  className="object-cover"
                   sizes="(max-width: 1024px) 100vw, 42vw"
                 />
                 <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-surface-lowest p-6">
@@ -227,7 +224,8 @@ export default function Home() {
               </h2>
             </div>
             <p className="max-w-md text-sm leading-6 text-on-surface-variant">
-              Próximamente se mostrarán fotografías reales. Estas imágenes son placeholders.
+              Estas imágenes están marcadas como placeholders. Se reemplazarán por
+              fotografías reales de trabajos cuando estén disponibles.
             </p>
           </div>
 

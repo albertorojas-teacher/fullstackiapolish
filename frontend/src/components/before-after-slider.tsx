@@ -1,23 +1,32 @@
 "use client";
 
-import Image from "next/image";
 import { useState } from "react";
+import {
+  ProjectImage,
+  type ProjectImageSource,
+} from "@/components/project-image";
 
 interface BeforeAfterSliderProps {
   label: string;
+  before?: ProjectImageSource;
+  after?: ProjectImageSource;
 }
 
-export function BeforeAfterSlider({ label }: BeforeAfterSliderProps) {
+export function BeforeAfterSlider({
+  label,
+  before,
+  after,
+}: BeforeAfterSliderProps) {
   const [position, setPosition] = useState(50);
 
   return (
     <div className="relative aspect-3/2 overflow-hidden rounded-sm">
-      <Image
-        src="/images/gallery-placeholder.svg"
-        alt={`Antes — imagen placeholder de ${label}`}
-        fill
-        className="object-cover"
+      <ProjectImage
+        label={`${label}, antes`}
+        source={before}
         sizes="(max-width: 1024px) 100vw, 33vw"
+        className="absolute inset-0 aspect-auto"
+        showPlaceholderLabel={false}
       />
 
       <div
@@ -25,12 +34,12 @@ export function BeforeAfterSlider({ label }: BeforeAfterSliderProps) {
         style={{ clipPath: `inset(0 ${100 - position}% 0 0)` }}
         aria-hidden="true"
       >
-        <Image
-          src="/images/gallery-placeholder.svg"
-          alt=""
-          fill
-          className="scale-[1.02] object-cover saturate-[1.35]"
+        <ProjectImage
+          label={`${label}, después`}
+          source={after}
           sizes="(max-width: 1024px) 100vw, 33vw"
+          className="absolute inset-0 aspect-auto"
+          showPlaceholderLabel={false}
         />
         <div className="absolute inset-0 bg-cyan-refraction/8" />
       </div>
