@@ -151,6 +151,8 @@ Criterio de salida:
 - No existen problemas críticos de navegación o lectura.
 - Los elementos interactivos son utilizables por teclado.
 
+Estado: completada. El comparador y menú móvil se revisaron en navegador, junto con overflow e imágenes en resoluciones móvil y escritorio.
+
 ### Fase 8 — Despliegue a producción
 
 1. Crear o confirmar el proyecto de Vercel asociado al repositorio.

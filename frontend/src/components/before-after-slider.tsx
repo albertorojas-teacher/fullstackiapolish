@@ -20,12 +20,12 @@ export function BeforeAfterSlider({
   const [position, setPosition] = useState(50);
 
   return (
-    <div className="relative aspect-3/2 overflow-hidden rounded-sm">
+    <div className="relative aspect-3/2 overflow-hidden rounded-sm focus-within:ring-2 focus-within:ring-cyan-refraction focus-within:ring-offset-2 focus-within:ring-offset-obsidian-base">
       <ProjectImage
         label={`${label}, antes`}
         source={before}
         sizes="(max-width: 1024px) 100vw, 33vw"
-        className="absolute inset-0 aspect-auto"
+        fillContainer
         showPlaceholderLabel={false}
       />
 
@@ -38,7 +38,7 @@ export function BeforeAfterSlider({
           label={`${label}, después`}
           source={after}
           sizes="(max-width: 1024px) 100vw, 33vw"
-          className="absolute inset-0 aspect-auto"
+          fillContainer
           showPlaceholderLabel={false}
         />
         <div className="absolute inset-0 bg-cyan-refraction/8" />
@@ -67,6 +67,7 @@ export function BeforeAfterSlider({
         onChange={(event) => setPosition(Number(event.target.value))}
         className="before-after-range absolute inset-0 h-full w-full cursor-ew-resize opacity-0"
         aria-label={`Comparar antes y después de ${label}`}
+        aria-valuetext={`${position}% de vista anterior`}
       />
     </div>
   );

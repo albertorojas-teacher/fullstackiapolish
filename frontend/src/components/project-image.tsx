@@ -11,6 +11,7 @@ interface ProjectImageProps {
   sizes: string;
   priority?: boolean;
   className?: string;
+  fillContainer?: boolean;
   showPlaceholderLabel?: boolean;
 }
 
@@ -20,10 +21,13 @@ export function ProjectImage({
   sizes,
   priority = false,
   className = "",
+  fillContainer = false,
   showPlaceholderLabel = true,
 }: ProjectImageProps) {
   return (
-    <div className={`relative aspect-3/2 overflow-hidden ${className}`}>
+    <div
+      className={`${fillContainer ? "absolute inset-0" : "relative aspect-3/2"} overflow-hidden ${className}`}
+    >
       <Image
         src={source?.src ?? "/images/gallery-placeholder.svg"}
         alt={source?.alt ?? `Imagen placeholder para ${label}`}
