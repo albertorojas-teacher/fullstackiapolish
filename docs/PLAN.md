@@ -127,8 +127,10 @@ Criterio de salida:
 2. Implementar Open Graph básico.
 3. Agregar metadatos de robots y una configuración de producción adecuada.
 4. Incorporar datos estructurados solo con información confirmada.
-5. Crear sitemap y manifest si corresponden al stack.
+5. Crear sitemap cuando se confirme el dominio de producción. No se requiere manifest de aplicación para el alcance actual.
 6. Configurar despliegue estático o exportación compatible con Vercel según las necesidades reales.
+7. Configurar `output: "export"` y validar los límites de exportación estática de Next.js.
+8. Bloquear la indexación en los despliegues de preview y habilitarla en producción.
 
 Criterio de salida:
 

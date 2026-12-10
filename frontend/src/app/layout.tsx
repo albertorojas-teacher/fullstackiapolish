@@ -16,16 +16,41 @@ const spaceGrotesk = Space_Grotesk({
   display: "swap",
 });
 
+const isProductionDeployment = process.env.VERCEL_ENV === "production";
+
 export const metadata: Metadata = {
-  title: "JCW Inversiones | Restauración y pulido de cristales en Chile",
+  applicationName: "JCW Inversiones",
+  title: {
+    default: "JCW Inversiones | Restauración y pulido de cristales en Chile",
+    template: "%s | JCW Inversiones",
+  },
   description:
     "Restauración y pulido especializado de cristales. Evaluación técnica previa y cobertura en todo Chile.",
+  category: "servicios de restauración de cristales",
+  keywords: [
+    "restauración de cristales",
+    "pulido de vidrio",
+    "pulido de cristales",
+    "cristales arquitectónicos",
+    "JCW Inversiones",
+    "Chile",
+  ],
+  robots: {
+    index: isProductionDeployment,
+    follow: true,
+  },
   openGraph: {
     title: "JCW Inversiones",
     description:
       "Restauración y pulido especializado de cristales en Chile.",
     locale: "es_CL",
     type: "website",
+  },
+  twitter: {
+    card: "summary",
+    title: "JCW Inversiones",
+    description:
+      "Restauración y pulido especializado de cristales en Chile.",
   },
 };
 
