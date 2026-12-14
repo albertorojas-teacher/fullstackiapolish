@@ -178,6 +178,8 @@ Criterio de salida:
 - No existen errores visibles, enlaces rotos ni fallos de navegación.
 - El sitio es accesible desde móvil y escritorio.
 
+Estado: completada. El proyecto `jcw-inversiones` quedó publicado en https://jcw-inversiones.vercel.app con HTTPS. El despliegue de producción está `READY`; se verificaron en navegador el título, los enlaces telefónicos, las imágenes placeholder y las preguntas frecuentes. No se configuró un dominio personalizado porque no forma parte del alcance confirmado.
+
 ## Verificaciones obligatorias
 
 Para la sección frontend:
